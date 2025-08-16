@@ -1,0 +1,26 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f7f8fa;
+  padding: 12px;
+  width: 300px;
+}
+
+h1 {
+  font-size: 16px;
+  margin-top: 0;
+}
+
+#result { display: none; }
+#result a { color: #0066cc; }
+#result button {
+  font-size: 12px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+#qr {
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  padding: 6px;
+}
